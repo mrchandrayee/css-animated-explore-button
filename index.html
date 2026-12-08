@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Glossy animated CSS Explore and Discover button recreation.">
+<title>CSS Animated Explore Button</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <span class="eyebrow">PURE CSS INTERACTION</span>
+    <h1>STOP SCROLLING…</h1>
+    <p>THIS BUTTON ANIMATION IS <strong>PURE CSS</strong></p>
+  </header>
+
+  <section class="stage" aria-label="Animated button demo">
+    <div class="stage-glow"></div>
+    <button class="button" id="explore-button" type="button" aria-label="Explore, activate to discover">
+      <span class="bg"></span>
+      <svg class="edge-shine" viewBox="0 0 320 104" aria-hidden="true">
+        <path d="M18 84 C8 78 5 66 5 51 L5 31 C5 14 17 4 35 4 L284 4" />
+      </svg>
+      <span class="wrap">
+        <span class="outline"></span>
+        <span class="content">
+          <span class="char state-1">Explore</span>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+          </span>
+          <span class="char state-2">Discover</span>
+        </span>
+      </span>
+      <span class="button-glint" aria-hidden="true"></span>
+    </button>
+    <p class="hint">HOVER OR CLICK THE BUTTON</p>
+  </section>
+
+  <section class="code-panels" aria-label="Source code preview">
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>HTML</b></header>
+      <pre><code>&lt;button class="button"&gt;
+  &lt;div class="bg"&gt;&lt;/div&gt;
+  &lt;svg&gt;...&lt;/svg&gt;
+  &lt;div class="wrap"&gt;
+    &lt;svg&gt;...&lt;/svg&gt;
+    &lt;div class="outline"&gt;&lt;/div&gt;
+    &lt;div class="content"&gt;
+      &lt;span class="char state-1"&gt;
+        Explore
+      &lt;/span&gt;
+      &lt;div class="icon"&gt;
+        &lt;div&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;span class="char state-2"&gt;
+        Discover
+      &lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/button&gt;</code></pre>
+    </article>
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>CSS</b></header>
+      <pre><code>.button {
+  --sky-100: #dff8ff;
+  --sky-200: #b8e8ff;
+  --sky-300: #7ddcff;
+  --sky-400: #38bdf8;
+  --sky-500: #114e6f;
+  border: 0;
+  cursor: pointer;
+  border-radius: 18px;
+  transform: rotate(353deg)
+    skewX(4deg);
+}
+
+.wrap {
+  background: linear-gradient(
+    to bottom,
+    var(--sky-100),
+    var(--sky-400)
+  );
+}</code></pre>
+    </article>
+    <article class="code-panel wide">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>ANIMATION</b></header>
+      <pre><code>.button:hover .state-1 { opacity: 0; transform: translateY(-140%); }
+.button:hover .state-2 { opacity: 1; transform: translateY(0); }
+.button:hover .icon { transform: translateX(5px); }
+.button:hover .wrap { filter: brightness(1.08); }
+.button:active { transform: rotate(353deg) skewX(4deg) scale(.96); }</code></pre>
+    </article>
+  </section>
+  <footer>FOLLOW FOR MORE CREATIVE UI ANIMATIONS</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
